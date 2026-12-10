@@ -10,12 +10,11 @@ __pycache__/
 
 # ---------------------------------------------------------------- pilot outputs
 # Large or regenerable outputs stay local. Tracked: the compact metric outputs (the
-# primary data: per-image metrics, logs, summaries, embeddings), the run log and the
-# Markdown report.
+# primary data: per-image metrics, logs, summaries, embeddings) and the Markdown report.
+# results/pilot_run.log is not tracked (contains local absolute paths).
 results/*
 !results/metrics/
 !results/pilot_report.md
-!results/pilot_run.log
 # Not tracked: images (~700 MB), cached latents/velocities (*.pt), prompt embeddings,
 # figures and PDFs (rebuild with the experiment scripts and scripts/make_report_pdf.py),
 # and results/archive/ (pre-follow-up snapshot; keep a local or external backup).
