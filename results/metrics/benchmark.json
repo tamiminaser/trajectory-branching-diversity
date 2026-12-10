@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model_id": "stabilityai/stable-diffusion-3.5-medium",
+    "revision": "b940f670f0eda2d07fbb75229e779da1ad11eb80",
+    "resolution": 512,
+    "dtype": "bfloat16",
+    "vae_dtype": "float32",
+    "device": "mps",
+    "num_steps": 40,
+    "guidance_scale": 4.5,
+    "use_t5": true,
+    "embedding_cache_dir": "results/embeddings"
+  },
+  "embed_seconds": 571.3280822919987,
+  "mem_after_load_gb": 5.394333696,
+  "peak_mem_gb": 7.75184384,
+  "latent_has_nan": false,
+  "image_has_nan": false,
+  "image_std": 68.40377371617271,
+  "image_non_constant": true,
+  "denoise_seconds": 30.864130250003655,
+  "decode_seconds": 0.8084848330036039,
+  "seconds_per_step": 0.7716032562500914,
+  "model_evals": 40,
+  "forward_passes": 80,
+  "projection": {
+    "full_image_seconds": 31.67261508300726,
+    "pilot_branch_images": 600,
+    "pilot_hours_estimate": 3.187276814409334
+  }
+}

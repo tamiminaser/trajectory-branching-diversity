@@ -1,0 +1,7 @@
+[
+  {"id": "open_soccer", "category": "open-ended", "text": "A soccer player playing in a stadium"},
+  {"id": "open_village", "category": "open-ended", "text": "A mountain village at sunset"},
+  {"id": "comp_car_house", "category": "compositional", "text": "A red car to the left of a blue house"},
+  {"id": "art_watercolor", "category": "artistic", "text": "Watercolor mountains"},
+  {"id": "human_chef", "category": "human-centered", "text": "A chef in a restaurant kitchen"}
+]

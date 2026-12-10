@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------- environment / caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.streamlit/secrets.toml
+.env
+
+# ---------------------------------------------------------------- pilot outputs
+# Large or regenerable outputs stay local. Tracked: the compact metric outputs (the
+# primary data: per-image metrics, logs, summaries, embeddings), the run log and the
+# Markdown report.
+results/*
+!results/metrics/
+!results/pilot_report.md
+!results/pilot_run.log
+# Not tracked: images (~700 MB), cached latents/velocities (*.pt), prompt embeddings,
+# figures and PDFs (rebuild with the experiment scripts and scripts/make_report_pdf.py),
+# and results/archive/ (pre-follow-up snapshot; keep a local or external backup).
+*.pt
+results_fake/
+
+# ---------------------------------------------------------------- research package
+# Built by research_package/tools/build_package.py. Track only the build script and
+# the hand-written documents; everything else is regenerated.
+research_package.zip
+research_package/*
+!research_package/README.md
+!research_package/methodology.md
+!research_package/data_dictionary.md
+!research_package/research_objective.md
+!research_package/figures/
+research_package/figures/*
+!research_package/figures/figure_captions.md
+!research_package/reproducibility/
+research_package/reproducibility/*
+!research_package/reproducibility/implementation_details.md
+!research_package/tools/
+research_package/tools/*
+!research_package/tools/build_package.py
+
+# ---------------------------------------------------------------- paper drafts
+# Manuscript drafts, figures, PDFs and the Lean verification project are kept out of git.
+paper_drafts/

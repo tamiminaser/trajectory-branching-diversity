@@ -1,0 +1,18 @@
+torch==2.15.0
+torchvision
+diffusers==0.43.0
+transformers==5.27.0
+accelerate
+safetensors
+sentencepiece
+protobuf
+huggingface_hub
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pillow==13.0.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+pyyaml
+pytest
+streamlit==1.68.0        # results review app (app/review_app.py)

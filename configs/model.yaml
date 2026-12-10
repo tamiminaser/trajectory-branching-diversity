@@ -1,0 +1,10 @@
+model_id: stabilityai/stable-diffusion-3.5-medium
+revision: b940f670f0eda2d07fbb75229e779da1ad11eb80
+resolution: 512
+dtype: bfloat16          # chosen/confirmed by scripts/benchmark.py
+vae_dtype: float32       # fp32 VAE decode avoids NaN/black images on MPS
+device: mps
+num_steps: 40            # reference schedule F
+guidance_scale: 4.5
+use_t5: true             # set false to drop T5-XXL if memory is too tight
+embedding_cache_dir: results/embeddings

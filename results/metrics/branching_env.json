@@ -1,0 +1,12 @@
+{
+  "torch": "2.15.0",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "device": "mps",
+  "dtype": "bfloat16",
+  "model": "stabilityai/stable-diffusion-3.5-medium",
+  "revision": "b940f670f0eda2d07fbb75229e779da1ad11eb80",
+  "resolution": 512,
+  "num_steps": 40,
+  "guidance": 4.5,
+  "fake": false
+}
